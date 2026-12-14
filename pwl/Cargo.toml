@@ -3,6 +3,7 @@ name = "ttf"
 version = "0.1.1"
 authors = ["Lucas Javaudin <lucas@lucasjavaudin.com>"]
 edition = "2021"
+rust-version.workspace = true
 description = "Piece-wise linear functions"
 repository = "https://github.com/Metropolis2/Metropolis-Core"
 keywords = ["travel-time", "piecewise"]

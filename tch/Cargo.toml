@@ -3,6 +3,7 @@ name = "tch"
 version = "0.4.3"
 authors = ["Lucas Javaudin <lucas@lucasjavaudin.com>"]
 edition = "2021"
+rust-version.workspace = true
 description = "Time-dependent contraction hierarchies"
 repository = "https://github.com/Metropolis2/Metropolis-Core"
 keywords = [

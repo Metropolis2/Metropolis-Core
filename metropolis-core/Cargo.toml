@@ -3,6 +3,7 @@ name = "metropolis-core"
 version = "1.5.0"
 authors = ["Lucas Javaudin <lucas@lucasjavaudin.com>"]
 edition = "2021"
+rust-version.workspace = true
 description = "Metropolis-Core: the Rust-based core of the METROPOLIS2 simulator."
 repository = "https://github.com/Metropolis2/Metropolis-Core"
 documentation = "https://docs.metropolis2.org"

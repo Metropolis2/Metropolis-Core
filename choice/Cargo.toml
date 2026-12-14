@@ -3,6 +3,7 @@ name = "choice"
 version = "0.2.0"
 authors = ["Lucas Javaudin <lucas@lucasjavaudin.com>"]
 edition = "2021"
+rust-version.workspace = true
 description = "Discrete and continuous choice models"
 repository = "https://github.com/Metropolis2/Metropolis-Core"
 keywords = ["choice", "logit", "discrete-choice"]

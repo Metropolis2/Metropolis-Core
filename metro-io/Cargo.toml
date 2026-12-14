@@ -3,6 +3,7 @@ name = "metro-io"
 version = "0.1.0"
 authors = ["Lucas Javaudin <lucas@lucasjavaudin.com>"]
 edition = "2021"
+rust-version.workspace = true
 description = "Input / output utilities shared by the Metropolis-Core crates"
 repository = "https://github.com/Metropolis2/Metropolis-Core"
 publish = false
