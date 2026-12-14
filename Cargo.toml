@@ -1,5 +1,5 @@
 [workspace]
-resolver = "2"
+resolver = "3"
 members = ["tch", "metropolis-core", "pwl", "choice", "metro-io"]
 
 [workspace.package]
