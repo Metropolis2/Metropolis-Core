@@ -12,7 +12,7 @@ license = "GPL-3.0-or-later"
 [dependencies]
 anyhow = "1.0"
 arrow = { version = "60.0", default-features = false, features = ["csv"] }
-enum-as-inner = "0.7"
+enum-as-inner = "1.0"
 foldhash = "0.2"
 hashbrown = { version = "0.17", features = ["rayon", "serde"] }
 log = "0.4"
